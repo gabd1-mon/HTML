@@ -67,7 +67,8 @@ nav ul {
 
 .txt{
     color: #0f2e46;
-    
+    align-items: center;
+    text-align: center;
 
 }
 
@@ -81,4 +82,71 @@ nav ul {
     font-size: 32px; 
     margin-top: 10px;
     
+}
+#txtsub{
+    font-size: 20px; 
+    color: white;
+
+}
+
+.divisor {
+    border: 0;          
+    height: 10px;        
+    background-color: #1a365d; 
+    margin: 0;
+    margin-top: 2px;          
+}
+
+
+#txt2sec2{
+    color: #d4941c;
+    font-size: 25px;
+}
+
+.historia{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+}
+.historia img{
+    width: 900px;
+    height: 400px;
+    margin-right: 50px;
+}
+
+.historia2 {
+display: flex;
+    align-items: flex-start; /* Alinha o texto e a imagem pelo topo */
+    justify-content: center;
+    gap: 60px;               
+    max-width: 1200px;
+    margin: 0 auto;   /* Não deixa o conteúdo espalhar demais */
+}
+
+.historia2 img {
+    width: 250px;           
+    height: auto; 
+    margin-left: 18vh;    
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.1);
+   
+}
+
+.blocotxt {
+    flex: 1;              
+}
+
+.blocotxt h2 {
+    font-size: 40px;
+    color: #1a365d;
+    margin-bottom: 20px;
+}
+
+.blocotxt p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify; /* Deixa o texto alinhado bonitinho dos dois lados */
 }
