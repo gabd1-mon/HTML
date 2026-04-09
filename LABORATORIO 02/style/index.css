@@ -26,6 +26,7 @@ nav ul {
     border: none;
     outline: none;
     cursor: pointer;
+    
 }
 #item2{
     background-color: #0f2e46;
@@ -58,6 +59,15 @@ nav ul {
     background-size: cover;
     background-position: center;
 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+.secao2{
+    margin-top: 5px;
+    background-color: #1a365d;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -150,3 +160,69 @@ display: flex;
     margin-bottom: 15px;
     text-align: justify; /* Deixa o texto alinhado bonitinho dos dois lados */
 }
+
+
+.secao-servicos {
+    background-color: #345678; 
+    color: white;
+    padding: 60px 10%;
+    text-align: center;
+    margin-top: 5px;
+}
+
+
+.titulo-servicos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.icone-estrela {
+    width: 35px;
+    height: auto;
+}
+
+.titulo-servicos h2 {
+    font-size: 32px;
+}
+
+/* Organização dos Cards em Grade */
+.container-grid {
+    display: flex;
+    flex-wrap: wrap;         /* Permite que os cards pulem de linha */
+    justify-content: center; /* Centraliza os cards */
+    gap: 50px 30px;          /* Espaço entre linhas e colunas */
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Estilo Individual de cada Card */
+.card {
+    display: flex;           /* Coloca o ícone ao lado do texto */
+    width: 45%;              /* Cada card ocupa quase metade da largura total */
+    min-width: 300px;        /* Evita que o card fique fino demais em telas menores */
+    align-items: flex-start; /* Alinha o ícone pelo topo do título */
+    text-align: left;
+}
+
+/* Tamanho fixo para os ícones do professor */
+.card img {
+    width: 65px;
+    height: auto;
+    margin-right: 20px;
+    flex-shrink: 0;          /* Impede que o texto "esmague" o ícone */
+}
+
+.card-texto h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card-texto p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.9); /* Branco levemente transparente para suavizar */
+}
+
